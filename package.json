@@ -1,0 +1,1 @@
+{"name":"deploy-hello","private":true,"scripts":{"start":"node server.js"}}
